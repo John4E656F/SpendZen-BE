@@ -1,0 +1,38 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output of build tools
+/bin/
+/build/
+
+/vendor/
+
+# Go workspace file
+go.work
+
+# Go files generated on build
+*.test
+
+# Dependency directories (remove if using Go modules)
+Godeps/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Env files
+.env
+.env.local
