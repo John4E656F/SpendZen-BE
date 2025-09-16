@@ -23,6 +23,10 @@ func setupRouter() *gin.Engine {
 
     // User save endpoint
     r.POST("/user/save", handlers.SaveUserHandler)
+    r.GET("/user", handlers.GetAllUsersHandler)
+    r.GET("/user/status", handlers.CheckUserStatusHandler)
+
+    r.POST("/goal/save", handlers.SaveGoalHandler)
 
     // Get user value from local map (example)
     r.GET("/user/:name", func(c *gin.Context) {
